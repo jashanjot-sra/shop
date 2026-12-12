@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaur Boutique — Unstitched Punjabi Suits & Traditional Fabrics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fcf9f5;
+      --surface: #ffffff;
+      --surface-alt: #f5eee6;
+      --ink: #1f1714;
+      --muted: #665852;
+      --primary: #8f2440;
+      --primary-hover: #731b32;
+      --gold: #b8862d;
+      --border: #e6dacd;
+      --shadow: 0 12px 30px rgba(31, 23, 20, 0.06);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      letter-spacing: -0.01em;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+    }
+
+    .topbar {
+      background: var(--ink);
+      color: #f8efe6;
+      text-align: center;
+      font-size: 0.82rem;
+      padding: 9px 16px;
+      letter-spacing: 0.4px;
+    }
+
+    .topbar span {
+      color: #e6b85c;
+      font-weight: 600;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(252, 249, 245, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+      gap: 16px;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .logo-main {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .logo-sub {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .bag-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .bag-count {
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.75rem;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    .hero {
+      padding: 56px 0 64px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      line-height: 1.08;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 em {
+      color: var(--primary);
+      font-style: italic;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 54ch;
+      margin-bottom: 28px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 0.92rem;
+    }
+
+    .trust-item span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-visual {
+      aspect-ratio: 4 / 5;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #f3e2d5 0%, #e7c6b8 50%, #d49a89 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-banner-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+      transition: opacity 0.35s ease;
+    }
+
+    .hero-banner-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(31, 23, 20, 0.14) 0%, rgba(31, 23, 20, 0.38) 100%);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .hero-top-bar {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .hero-visual-tag {
+      background: rgba(255, 255, 255, 0.94);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .banner-controls {
+      display: flex;
+      gap: 6px;
+    }
+
+    .banner-step-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-visual-caption {
+      position: relative;
+      z-index: 3;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      padding: 15px 16px;
+      border-radius: 12px;
+    }
+
+    .hero-visual-caption h3 {
+      font-size: 1.35rem;
+      margin-bottom: 3px;
+    }
+
+    .hero-visual-caption p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .banner-dots {
+      display: flex;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .banner-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      border: none;
+      background: var(--border);
+      padding: 0;
+    }
+
+    .banner-dot.active {
+      width: 22px;
+      background: var(--primary);
+    }
+
+    section {
+      padding: 64px 0;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 3.5vw, 2.75rem);
+      line-height: 1.1;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      max-width: 52ch;
+      font-size: 0.96rem;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .filter-btn {
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 24px;
+    }
+
+    .product-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+
+    .product-img-wrap {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+
+    .product-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cat-pill {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .product-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .product-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .product-meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .product-price {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .card-actions .btn {
+      padding: 10px 12px;
+      font-size: 0.84rem;
+      border-radius: 8px;
+    }
+
+    .features-band {
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .feature-num {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .inquiry-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: clamp(24px, 4vw, 44px);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+
+    form {
+      display: grid;
+      gap: 12px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(31, 23, 20, 0.45);
+      z-index: 60;
+      display: none;
+    }
+
+    .drawer-backdrop.open {
+      display: block;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: -420px;
+      width: min(400px, 92vw);
+      height: 100vh;
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      z-index: 70;
+      display: flex;
+      flex-direction: column;
+      transition: right 0.28s ease;
+    }
+
+    .drawer.open {
+      right: 0;
+    }
+
+    .drawer-head, .drawer-foot {
+      padding: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .drawer-foot {
+      border-top: 1px solid var(--border);
+      border-bottom: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .drawer-body {
+      padding: 20px;
+      flex: 1;
+      overflow-y: auto;
+      display: grid;
+      gap: 12px;
+      align-content: start;
+    }
+
+    .bag-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+    }
+
+    .remove-btn {
+      background: none;
+      border: none;
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    footer {
+      padding: 36px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    @media (max-width: 860px) {
+      .hero, .inquiry-wrap {
+        grid-template-columns: 1fr;
+      }
+      .nav-links, .trust-strip {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    100% Unstitched Punjabi Suits & Traditional Fabrics — <span>Direct WhatsApp Ordering Available</span>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">
+        <span class="logo-main">Kaur Boutique</span>
+        <span class="logo-sub">Unstitched Studio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#collections">Collections</a>
+        <a href="#how-to-order">How to Order</a>
+        <a href="#inquiry">Custom Inquiry</a>
+      </nav>
+      <button class="bag-btn" id="openBagBtn" type="button">
+        Order Bag <span class="bag-count" id="bagCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <span class="eyebrow">Fresh Unstitched Arrivals</span>
+        <h1>Punjabi Suits Crafted for <em>Everyday Grace</em> &amp; Festive Charm</h1>
+        <p>
+          Explore unstitched kurti-salwar sets, embroidered festive suits, and men's kurta pajama sets—made for custom tailoring and effortless style.
+        </p>
+        <div class="hero-cta">
+          <a href="#collections" class="btn btn-primary">Explore Collection</a>
+          <a href="#inquiry" class="btn btn-outline">Custom Fabric Inquiry</a>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-item">
+            <strong>100% Unstitched</strong>
+            <span>Tailor to your exact fit</span>
+          </div>
+          <div class="trust-item">
+            <strong>Flat-Lay Clarity</strong>
+            <span>True colors &amp; dupatta view</span>
+          </div>
+          <div class="trust-item">
+            <strong>WhatsApp Support</strong>
+            <span>Fast personal confirmation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-visual">
+          <img
+            id="heroBannerImg"
+            src="images/suit-sage-gold.jpg"
+            alt="Kaur Boutique Signature Edit"
+            class="hero-banner-img"
+          />
+          <div class="hero-banner-overlay"></div>
+          <div class="hero-top-bar">
+            <span class="hero-visual-tag">Signature Edit</span>
+            <div class="banner-controls">
+              <button type="button" class="banner-step-btn" id="prevBannerBtn" aria-label="Previous banner slide">‹</button>
+              <button type="button" class="banner-step-btn" id="nextBannerBtn" aria-label="Next banner slide">›</button>
+            </div>
+          </div>
+          <div class="hero-visual-caption">
+            <h3 id="heroBannerTitle">Festive Embroidered Suits</h3>
+            <p id="heroBannerSub">Rich unstitched fabrics, delicate borders &amp; dupattas.</p>
+            <div class="banner-dots" id="bannerDots"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="container">
+      <div class="section-head">
+        <div>
+          <h2>Featured Collection</h2>
+          <p>Filter by category, add pieces to your Order Bag, or inquire directly on WhatsApp.</p>
+        </div>
+      </div>
+
+      <div class="filters" id="filterBar">
+        <button class="filter-btn active" data-filter="all" type="button">All Items</button>
+        <button class="filter-btn" data-filter="kurti-salwar" type="button">Kurti &amp; Salwar</button>
+        <button class="filter-btn" data-filter="women-suit" type="button">Festive &amp; Suit Sets</button>
+        <button class="filter-btn" data-filter="mens" type="button">Men’s Kurta Pajama</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section id="how-to-order" class="features-band">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>How to Order</h2>
+            <p>Simple three-step ordering designed for quick confirmation.</p>
+          </div>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-num">Step 1</div>
+            <h3>Choose Your Pieces</h3>
+            <p>Browse the catalog and tap "Add to Bag" or "WhatsApp" on the items you want.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-num">Step 2</div>
+            <h3>Send Your Selection</h3>
+            <p>Your chosen items automatically format into a clean WhatsApp message ready to send.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-num">Step 3</div>
+            <h3>Confirm &amp; Dispatch</h3>
+            <p>We verify availability, share payment/delivery details, and dispatch your parcel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="inquiry" class="container">
+      <div class="inquiry-wrap">
+        <div>
+          <h2>Looking for a Specific Color or Family Order?</h2>
+          <p style="color: var(--muted); margin-top: 8px;">
+            Tell us the fabric type, occasion, or shade you have in mind. We will share matching options directly on WhatsApp.
+          </p>
+        </div>
+        <form id="inquiryForm">
+          <input type="text" id="custName" placeholder="Your Full Name" required />
+          <input type="tel" id="custPhone" placeholder="Your WhatsApp Number" required />
+          <select id="custCategory">
+            <option value="Kurti & Salwar Fabric">Kurti &amp; Salwar Fabric</option>
+            <option value="Festive & Suit Set">Festive &amp; Suit Set</option>
+            <option value="Men's Kurta Pajama">Men’s Kurta Pajama</option>
+          </select>
+          <textarea id="custNote" rows="3" placeholder="Mention preferred color, fabric, or design name..." required></textarea>
+          <button type="submit" class="btn btn-primary">Send Inquiry on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>Kaur Boutique</strong> — Unstitched Punjabi Suits &amp; Traditional Wear</div>
+      <div>Kurti-Salwar • Festive Suits • Men’s Kurta Pajama</div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="bagDrawer" aria-label="Order Bag">
+    <div class="drawer-head">
+      <h3 style="font-size: 1.45rem;">Your Order Bag</h3>
+      <button type="button" class="remove-btn" id="closeBagBtn" style="font-size: 0.95rem;">Close ✕</button>
+    </div>
+    <div class="drawer-body" id="bagItems"></div>
+    <div class="drawer-foot">
+      <div class="total-row">
+        <span>Estimated Total</span>
+        <span id="bagTotal">₹0</span>
+      </div>
+      <button type="button" class="btn btn-primary" id="checkoutWhatsAppBtn">Order Full Bag on WhatsApp</button>
+    </div>
+  </aside>
+
+  <script>
+    const WHATSAPP_NUMBER = "9350300532";
+
+    const bannerSlides = [
+      {
+        image: "images/suit-sage-gold.jpg",
+        title: "Festive Embroidered Suits",
+        sub: "Rich unstitched fabrics, delicate borders & dupattas."
+      },
+      {
+        image: "images/suit-floral-pink.jpg",
+        title: "Unstitched Kurti & Dupatta Sets",
+        sub: "Fresh floral prints & soft fabrics for everyday elegance."
+      },
+      {
+        image: "images/Premium Beige Kurta Pajama Collection.png",
+        title: "Men’s Cotton Kurta Pajama",
+        sub: "Soft, breathable comfort across classic shades."
+      }
+    ];
+
+    const products = [
+      {
+        id: "kb-201",
+        name: "Magenta Floral Kurti & Dupatta Set",
+        category: "kurti-salwar",
+        categoryLabel: "Kurti & Salwar",
+        fabric: "Unstitched Printed Top & Striped Dupatta",
+        price: 1099,
+        image: "images/suit-floral-pink.jpg"
+      },
+      {
+        id: "kb-202",
+        name: "Beige Scallop Wave Suit Set",
+        category: "kurti-salwar",
+        categoryLabel: "Kurti & Salwar",
+        fabric: "Unstitched Lizi Bizi Print with Cotton Dupatta",
+        price: 399,
+        image: "images/suit-beige-wave.jpg"
+      },
+      {
+        id: "kb-203",
+        name: "Sage Teal Gold Embroidered Suit",
+        category: "women-suit",
+        categoryLabel: "Festive & Suit",
+        fabric: "Crushed Unstitched Suit with Gold Border Work",
+        price: 1199,
+        image: "images/suit-sage-gold.jpg"
+      },
+      {
+        id: "kb-204",
+        name: "Blush Rose Silk Embroidered Suit",
+        category: "women-suit",
+        categoryLabel: "Festive & Suit",
+        fabric: "Jannat Silk Unstitched Suit with Pure Bottom",
+        price: 1099,
+        image: "images/suit-blush-silk.jpg"
+      },
+      {
+        id: "kb-301",
+        name: "Grey Kurta Pajama Set",
+        category: "mens",
+        categoryLabel: "Men’s Wear",
+        fabric: "Soft Cotton Traditional Kurta & Pajama",
+        price: 599,
+        image: "images/Grey_Kurta_Pajama.jpg"
+      },
+      {
+        id: "kb-302",
+        name: "Pink Kurta Pajama Set",
+        category: "mens",
+        categoryLabel: "Men’s Wear",
+        fabric: "Soft Cotton Traditional Kurta & Pajama",
+        price: 399,
+        image: "images/Pink_Kurta_Pajama.jpg"
+      },
+      {
+        id: "kb-303",
+        name: "Premium Beige Kurta Pajama Collection",
+        category: "mens",
+        categoryLabel: "Men’s Wear",
+        fabric: "Premium Cotton Soft Fabric with All-Day Comfort",
+        price: 399,
+        image: "images/Premium Beige Kurta Pajama Collection.png"
+      },
+      {
+        id: "kb-304",
+        name: "White Kurta Pajama Set",
+        category: "mens",
+        categoryLabel: "Men’s Wear",
+        fabric: "Soft Cotton Traditional Kurta & Pajama",
+        price: 499,
+        image: "images/White_Kurta_Pajama.jpg"
+      }
+    ];
+
+    let bag = [];
+    let activeFilter = "all";
+    let currentSlide = 0;
+
+    const productGrid = document.getElementById("productGrid");
+    const bagCount = document.getElementById("bagCount");
+    const bagItems = document.getElementById("bagItems");
+    const bagTotal = document.getElementById("bagTotal");
+    const bagDrawer = document.getElementById("bagDrawer");
+    const drawerBackdrop = document.getElementById("drawerBackdrop");
+    const heroBannerImg = document.getElementById("heroBannerImg");
+    const heroBannerTitle = document.getElementById("heroBannerTitle");
+    const heroBannerSub = document.getElementById("heroBannerSub");
+    const bannerDots = document.getElementById("bannerDots");
+
+    function renderBannerSlide() {
+      const slide = bannerSlides[currentSlide];
+      heroBannerImg.style.opacity = "0.25";
+      heroBannerImg.src = slide.image;
+      heroBannerImg.onload = () => {
+        heroBannerImg.style.opacity = "1";
+      };
+      heroBannerImg.onerror = () => {
+        heroBannerImg.style.opacity = "0";
+      };
+      heroBannerTitle.textContent = slide.title;
+      heroBannerSub.textContent = slide.sub;
+
+      bannerDots.innerHTML = bannerSlides
+        .map(
+          (_, i) =>
+            `<button type="button" class="banner-dot ${i === currentSlide ? "active" : ""}" onclick="setBannerSlide(${i})" aria-label="Slide ${i + 1}"></button>`
+        )
+        .join("");
+    }
+
+    function setBannerSlide(index) {
+      currentSlide = (index + bannerSlides.length) % bannerSlides.length;
+      renderBannerSlide();
+    }
+
+    document.getElementById("prevBannerBtn").addEventListener("click", () => setBannerSlide(currentSlide - 1));
+    document.getElementById("nextBannerBtn").addEventListener("click", () => setBannerSlide(currentSlide + 1));
+
+    setInterval(() => {
+      setBannerSlide(currentSlide + 1);
+    }, 4500);
+
+    function renderProducts() {
+      const filtered =
+        activeFilter === "all"
+          ? products
+          : products.filter((p) => p.category === activeFilter);
+
+      productGrid.innerHTML = filtered
+        .map(
+          (item) => `
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <span class="cat-pill">${item.categoryLabel}</span>
+              <img src="${item.image}" alt="${item.name}" />
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">${item.name}</h3>
+                <p class="product-meta">${item.fabric}</p>
+                <div class="product-price">₹${item.price.toLocaleString("en-IN")}</div>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn btn-outline" onclick="addToBag('${item.id}')">Add to Bag</button>
+                <a
+                  class="btn btn-primary"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+                    `Hello Kaur Boutique, I am interested in:\n• ${item.name} (₹${item.price})`
+                  )}"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+    }
+
+    function addToBag(id) {
+      const found = products.find((p) => p.id === id);
+      if (!found) return;
+      bag.push(found);
+      updateBagUI();
+      openBag();
+    }
+
+    function removeFromBag(index) {
+      bag.splice(index, 1);
+      updateBagUI();
+    }
+
+    function updateBagUI() {
+      bagCount.textContent = bag.length;
+      if (bag.length === 0) {
+        bagItems.innerHTML = `<p style="color: var(--muted); font-size: 0.92rem;">Your order bag is empty. Add items from the collection to send a combined order on WhatsApp.</p>`;
+        bagTotal.textContent = "₹0";
+        return;
+      }
+
+      let total = 0;
+      bagItems.innerHTML = bag
+        .map((item, idx) => {
+          total += item.price;
+          return `
+            <div class="bag-item">
+              <div>
+                <h4>${item.name}</h4>
+                <span>₹${item.price.toLocaleString("en-IN")}</span>
+              </div>
+              <button type="button" class="remove-btn" onclick="removeFromBag(${idx})">Remove</button>
+            </div>
+          `;
+        })
+        .join("");
+
+      bagTotal.textContent = `₹${total.toLocaleString("en-IN")}`;
+    }
+
+    function openBag() {
+      bagDrawer.classList.add("open");
+      drawerBackdrop.classList.add("open");
+    }
+
+    function closeBag() {
+      bagDrawer.classList.remove("open");
+      drawerBackdrop.classList.remove("open");
+    }
+
+    document.getElementById("openBagBtn").addEventListener("click", openBag);
+    document.getElementById("closeBagBtn").addEventListener("click", closeBag);
+    drawerBackdrop.addEventListener("click", closeBag);
+
+    document.getElementById("checkoutWhatsAppBtn").addEventListener("click", () => {
+      if (bag.length === 0) {
+        alert("Please add at least one item to your Order Bag first.");
+        return;
+      }
+      const lines = bag.map((item, i) => `${i + 1}. ${item.name} — ₹${item.price}`);
+      const total = bag.reduce((sum, item) => sum + item.price, 0);
+      const message = `Hello Kaur Boutique, I would like to order these items:\n\n${lines.join(
+        "\n"
+      )}\n\nEstimated Total: ₹${total.toLocaleString("en-IN")}`;
+      window.open(
+        `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,
+        "_blank",
+        "noopener"
+      );
+    });
+
+    document.getElementById("filterBar").addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-btn");
+      if (!btn) return;
+      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeFilter = btn.dataset.filter;
+      renderProducts();
+    });
+
+    document.getElementById("inquiryForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("custName").value.trim();
+      const phone = document.getElementById("custPhone").value.trim();
+      const category = document.getElementById("custCategory").value;
+      const note = document.getElementById("custNote").value.trim();
+
+      const msg = `Hello Kaur Boutique,\nName: ${name}\nWhatsApp: ${phone}\nCategory: ${category}\nRequest: ${note}`;
+      window.open(
+        `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,
+        "_blank",
+        "noopener"
+      );
+    });
+
+    renderBannerSlide();
+    renderProducts();
+    updateBagUI();
+  </script>
+</body>
+</html>
